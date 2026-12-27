@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pavan-ramavath-53ba98324/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:pavanramavath9010@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pavanramavath9010@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
@@ -64,9 +64,16 @@
 
 ---
 
+### 🗓️ My GitHub Journey
+
+- **2026:** Deep learning and MLOps (DL labs, Docker ML deployment), LLM and agent projects (Code Mind, Efficient LLM Tutor, tool selection, AI chat assistant), backend systems (distributed LSM KV store, log insight engine, blog website), computer vision and IoT (line follower, ingredient prediction, IoT project), retail analytics, CAPEv2 analysis, DSA and SQL practice
+- **2025:** Machine learning, shell scripting, data structures, CIS and cryptography labs, iGaze, SQL injection
+- **2024:** Joined GitHub in September and started with OOPs labs
+
+---
+
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=RamavathPavan-181611&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RamavathPavan-181611&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
-</p>
+<p><img src="https://github-stats-extended.vercel.app/api?username=RamavathPavan-181611&theme=dark&include_all_commits=true" alt="GitHub stats"/></p>
+<p><img src="https://streak-stats.demolab.com?user=RamavathPavan-181611&theme=dark" alt="GitHub streak"/></p>
+<p><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RamavathPavan-181611&theme=dark&layout=compact&langs_count=6" alt="Top languages"/></p>
